@@ -50,7 +50,7 @@ export default function HomePage() {
     return (
         <div className="flex justify-center">
             <h1>Home Page</h1>
-            <div className="glassContainer ">
+            <div className="">
                 <div className=" grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 ">
                     {error && <p>{error}</p>}
                     {data && data.map((poke) => (

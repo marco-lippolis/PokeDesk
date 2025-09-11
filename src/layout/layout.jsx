@@ -6,7 +6,7 @@ import HomePage from "../pages/homepage";
 
 export default function Layout() {
     return (
-        <div className="bg-gradient-to-b from-zinc-800 via-slate-600 to-gray-200">
+        <div className="bg-gradient-to-b from-gray-200 via-slate-600 to-gray-200">
             <Header/>
 
             <div>
